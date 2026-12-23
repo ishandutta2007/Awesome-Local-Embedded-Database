@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Local-Embedded-Database/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Local-Embedded-Database?style=flat-square&logo=github&color=yellow" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Local-Embedded-Database/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Local-Embedded-Database?style=flat-square&logo=github&color=yellow" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Local-Embedded-Database/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Local-Embedded-Database?style=flat-square&logo=github&color=blue" alt="GitHub Forks"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Local-Embedded-Database/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Local-Embedded-Database?style=flat-square&logo=github&color=red" alt="GitHub Issues"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Local-Embedded-Database/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Local-Embedded-Database?style=flat-square&color=green" alt="License"/></a>
@@ -62,7 +62,7 @@ The **embedded/local database market** 💰 is estimated at **$8–12B annually*
 
 ## 📦 Open-Source GitHub Projects
 
-| Stars | Project | Description |
+| GitHub_Stars | Project | Description |
 |-------|---------|-------------|
 | [![Redis Stars](https://img.shields.io/github/stars/redis/redis?style=social&color=white)](https://github.com/redis/redis/stargazers) | **[Redis](https://github.com/redis/redis)** ⚡ | **In-memory data structure store**—used as database, cache, message broker. **License**: BSD-3 (core), RSALv2/SSPLv1 (modules). **Persistence**: RDB snapshots + AOF. **Data types**: strings, hashes, lists, sets, sorted sets, streams, geospatial, bitmaps, hyperloglog. **Replication**: async primary-replica, Redis Cluster for sharding. **Modules**: RediSearch, RedisJSON, RedisTimeSeries, RedisBloom. **Best for**: caching, session stores, real-time leaderboards, pub/sub, rate limiting. |
 | [![etcd Stars](https://img.shields.io/github/stars/etcd-io/etcd?style=social&color=white)](https://github.com/etcd-io/etcd/stargazers) | **[etcd](https://github.com/etcd-io/etcd)** 🔑 | **Distributed reliable key-value store**—Raft consensus, used by Kubernetes for cluster state. **License**: Apache-2.0. **Features**: watches, leases, transactions, multi-version concurrency control (MVCC). **Performance**: ~10K writes/sec on SSD. **Best for**: service discovery, configuration management, leader election, distributed locking. |
